@@ -1,0 +1,72 @@
+DOC - SCHEMA EN ETOILE : ANALYSE DES TRACKS PRESENTS SUR LES CDs
+=================================================================
+
+Methode : demarche de Ralph Kimball (chapitre 5), appliquee a la base musicale
+(7 tables normalisees : Artist, Album, Track, Genre, MediaType, Playlist, PlaylistTrack).
+
+-----------------------------------------------------------------
+ETAPE 1 : CHOISIR LE PROCESSUS METIER
+-----------------------------------------------------------------
+Question : quel est le processus metier a modeliser ?
+Reponse  : l'analyse des morceaux (tracks) presents sur les CDs.
+Les utilisateurs veulent repondre a des questions du type : quels morceaux sont
+les plus longs, les plus lourds, les plus chers, par artiste, album, genre,
+type de media ou annee de production ?
+
+-----------------------------------------------------------------
+ETAPE 2 : CHOISIR LE GRAIN
+-----------------------------------------------------------------
+Question : quel est le niveau de detail le plus atomique ?
+Reponse  : UNE LIGNE = UN MORCEAU (track) d'un album.
+C'est le niveau le plus fin : un morceau ne peut pas etre divise davantage.
+On evite de modeliser au niveau de l'album, car on ne pourrait plus repondre
+simplement aux questions portant sur les morceaux.
+Les playlists correspondent a un autre grain (un morceau dans une playlist) :
+elles ne sont donc pas stockees dans cette table de faits.
+
+-----------------------------------------------------------------
+ETAPE 3 : CHOISIR LES DIMENSIONS
+-----------------------------------------------------------------
+Question : comment les gens du metier decrivent-ils un morceau ?
+Reponse  : par son artiste, son album, son genre, son support et son identite.
+
+- DimArtist    : ArtistId (PK), Name, BirthYear, Country            -> QUI l'a produit
+- DimAlbum     : AlbumId (PK), Title, ProductionYear, CD_number     -> SUR QUEL album / QUAND
+- DimGenre     : GenreId (PK), Name                                 -> QUEL style
+- DimMediaType : MediaTypeId (PK), Name                             -> QUEL support
+- DimTrack     : TrackId (PK), Name, Composer                       -> QUEL morceau
+
+Chaque dimension possede une cle primaire unique et des attributs descriptifs.
+Denormalisation : l'artiste est relie directement a la table de faits
+(ArtistId), ce qui evite la jointure Track -> Album -> Artist.
+
+-----------------------------------------------------------------
+ETAPE 4 : DETERMINER LES FAITS (DONNEES NUMERIQUES)
+-----------------------------------------------------------------
+Question : a quoi veut-on repondre ?
+Reponse  : on mesure la duree, la taille et le prix des morceaux.
+
+Table de faits FactTrack :
+- cles etrangeres : TrackId, AlbumId, ArtistId, GenreId, MediaTypeId
+- mesures         : Milliseconds (duree), Bytes (taille), UnitPrice (prix unitaire)
+
+Toutes les mesures sont fideles au grain (une valeur par morceau).
+Les mesures d'un autre grain iraient dans une autre table de faits.
+
+-----------------------------------------------------------------
+SCHEMA (texte)
+-----------------------------------------------------------------
+              DimArtist
+                  |
+   DimAlbum ---- FactTrack ---- DimGenre
+                  |      \
+              DimTrack    DimMediaType
+
+Resultat : 1 table de faits + 5 dimensions = 6 tables (script : star.sql).
+
+-----------------------------------------------------------------
+AVANTAGES DU MODELE
+-----------------------------------------------------------------
+- Moins de jointures : chaque dimension se relie directement a FactTrack.
+- Requetes d'analyse plus simples et plus rapides.
+- Modele flexible et extensible (on peut ajouter une dimension).
