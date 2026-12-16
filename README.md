@@ -58,6 +58,4 @@ Les données fournies ne comportent pas de mesure directe du nombre d'écoutes. 
 
 Les résultats enregistrés lors de l'évaluation sont fournis dans `answer.txt`.
 
-## Auteur
 
-MASSALLA
