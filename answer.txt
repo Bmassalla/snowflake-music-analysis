@@ -1,5 +1,10 @@
+----------------------------------------------------------------------
+----------------- RESULTATS DES REQUETES -----------------------------
+-----------------------------------------------------------------------
 
-Q1
+---------------------------------------------------------
+Q1-Donnez les titres des albums qui ont plus de 1 CD.
+------------------------------------------------------------
 Restless and Wild
 Facelift
 BackBeat Soundtrack
@@ -171,7 +176,9 @@ Great Recordings of the Century - Shubert: Schwanengesang; 4 Lieder
 Respighi:Pines of Rome
 (169 ligne(s))
 
-Q2
+----------------------------------------------------- 
+Q2-Donnez les morceaux produits en 2000 ou en 2002.
+-----------------------------------------------------
 2 | Balls to the Wall | 2000
 3 | Fast As a Shark | 2002
 4 | Restless and Wild | 2002
@@ -446,9 +453,11 @@ Q2
 3503 | Koyaanisqatsi | 2000
 (272 ligne(s))
 
-Q3
+------ ---------------------------------------------------------------
+Q3-Donnez le nom et le compositeur des morceaux de Rock et de Jazz.
+-----------------------------------------------------------------------
 For Those About To Rock (We Salute You) | Angus Young; Malcolm Young; Brian Johnson | Rock
-
+Balls to the Wall | NULL | Rock
 Fast As a Shark | F. Baltes; S. Kaufman; U. Dirkscneider & W. Hoffman | Rock
 Restless and Wild | F. Baltes; R.A. Smith-Diesel; S. Kaufman; U. Dirkscneider & W. Hoffman | Rock
 Princess of the Dawn | Deaffy & R.A. Smith-Diesel | Rock
@@ -509,20 +518,20 @@ Put You Down | Jerry Cantrell | Rock
 Confusion | Jerry Cantrell; Michael Starr; Layne Staley | Rock
 I Know Somethin (Bout You) | Jerry Cantrell | Rock
 Real Thing | Jerry Cantrell; Layne Staley | Rock
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Desafinado | NULL | Jazz
+Garota De Ipanema | NULL | Jazz
+Samba De Uma Nota Só (One Note Samba) | NULL | Jazz
+Por Causa De Você | NULL | Jazz
+Ligia | NULL | Jazz
+Fotografia | NULL | Jazz
+Dindi (Dindi) | NULL | Jazz
+Se Todos Fossem Iguais A Você (Instrumental) | NULL | Jazz
+Falando De Amor | NULL | Jazz
+Angela | NULL | Jazz
+Corcovado (Quiet Nights Of Quiet Stars) | NULL | Jazz
+Outra Vez | NULL | Jazz
+O Boto (Bôto) | NULL | Jazz
+Canta, Canta Mais | NULL | Jazz
 Cochise | Audioslave/Chris Cornell | Rock
 Show Me How to Live | Audioslave/Chris Cornell | Rock
 Gasoline | Audioslave/Chris Cornell | Rock
@@ -605,18 +614,18 @@ Rock And Roll All Nite | Paul Stanley; Gene Simmons | Rock
 Cold Gin | Ace Frehley | Rock
 Plaster Caster | Gene Simmons | Rock
 God Gave Rock Roll To You | Paul Stanley; Gene Simmons; Rus Ballard; Bob Ezrin | Rock
-
-
-
-
-
-
-
-
-
-
-
-
+Heart of the Night | NULL | Jazz
+De La Luz | NULL | Jazz
+Westwood Moon | NULL | Jazz
+Midnight | NULL | Jazz
+Playtime | NULL | Jazz
+Surrender | NULL | Jazz
+"Valentino""s | NULL | Jazz"
+Believe | NULL | Jazz
+As We Sleep | NULL | Jazz
+When Evening Falls | NULL | Jazz
+J Squared | NULL | Jazz
+Best Thing | NULL | Jazz
 Into The Light | David Coverdale | Rock
 River Song | David Coverdale | Rock
 She Give Me ... | David Coverdale | Rock
@@ -682,28 +691,28 @@ Space Truckin'' | Blackmore/Gillan/Glover/Lord/Paice | Rock
 Going Down / Highway Star | Gillan/Glover/Lord/Nix - Blackmore/Paice | Rock
 Mistreated (Alternate Version) | Blackmore/Coverdale | Rock
 You Fool No One (Alternate Version) | Blackmore/Coverdale/Lord/Paice | Rock
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Jeepers Creepers | NULL | Jazz
+Blue Rythm Fantasy | NULL | Jazz
+Drum Boogie | NULL | Jazz
+Let Me Off Uptown | NULL | Jazz
+Leave Us Leap | NULL | Jazz
+Opus No.1 | NULL | Jazz
+Boogie Blues | NULL | Jazz
+How High The Moon | NULL | Jazz
+Disc Jockey Jump | NULL | Jazz
+"Up An"" Atom | NULL | Jazz"
+Bop Boogie | NULL | Jazz
+Lemon Drop | NULL | Jazz
+Coronation Drop | NULL | Jazz
+Overtime | NULL | Jazz
+Imagination | NULL | Jazz
+"Don""t Take Your Love From Me | NULL | Jazz"
+Midget | NULL | Jazz
+"I""m Coming Virginia | NULL | Jazz"
+"Payin"" Them Dues Blues | NULL | Jazz"
+Jungle Drums | NULL | Jazz
+Showcase | NULL | Jazz
+Swedish Schnapps | NULL | Jazz
 Susie Q | Hawkins-Lewis-Broadwater | Rock
 I Put A Spell On You | Jay Hawkins | Rock
 Proud Mary | J. C. Fogerty | Rock
@@ -825,22 +834,22 @@ A Twist In The Tail | roger glover | Rock
 Nasty Piece Of Work | jon lord/roger glover | Rock
 Solitaire | roger glover | Rock
 One Man''s Meat | roger glover | Rock
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Pour Some Sugar On Me | NULL | Rock
+Photograph | NULL | Rock
+Love Bites | NULL | Rock
+"Let""s Get Rocked | NULL | Rock"
+Two Steps Behind [Acoustic Version] | NULL | Rock
+Animal | NULL | Rock
+Heaven Is | NULL | Rock
+Rocket | NULL | Rock
+When Love & Hate Collide | NULL | Rock
+Action | NULL | Rock
+Make Love Like A Man | NULL | Rock
+Armageddon It | NULL | Rock
+Have You Ever Needed Someone So Bad | NULL | Rock
+Rock Of Ages | NULL | Rock
+Hysteria | NULL | Rock
+"Bringin"" On The Heartbreak | NULL | Rock"
 Roll Call | Jim Beard | Jazz
 Otay | John Scofield; Robert Aries; Milton Chambers and Gary Grainger | Jazz
 Groovus Interruptus | Jim Beard | Jazz
@@ -898,37 +907,37 @@ February Stars | Dave; Taylor; Nate; Chris | Rock
 Everlong | Dave Grohl | Rock
 Walking After You | Dave Grohl | Rock
 New Way Home | Dave; Taylor; Nate; Chris | Rock
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Doce De Carnaval (Candy All) | NULL | Jazz
+Lamento De Carnaval | NULL | Jazz
+Pretinha | NULL | Jazz
+Welcome to the Jungle | NULL | Rock
+"It""s So Easy | NULL | Rock"
+Nightrain | NULL | Rock
+Out Ta Get Me | NULL | Rock
+Mr. Brownstone | NULL | Rock
+Paradise City | NULL | Rock
+My Michelle | NULL | Rock
+Think About You | NULL | Rock
+"Sweet Child O"" Mine | NULL | Rock"
+"You""re Crazy | NULL | Rock"
+Anything Goes | NULL | Rock
+Rocket Queen | NULL | Rock
+Right Next Door to Hell | NULL | Rock
+"Dust N"" Bones | NULL | Rock"
+Live and Let Die | NULL | Rock
+"Don""t Cry (Original) | NULL | Rock"
+Perfect Crime | NULL | Rock
+"You Ain""t the First | NULL | Rock"
+Bad Obsession | NULL | Rock
+Back off Bitch | NULL | Rock
+"Double Talkin"" Jive | NULL | Rock"
+November Rain | NULL | Rock
+The Garden | NULL | Rock
+Garden of Eden | NULL | Rock
+"Don""t Damn Me | NULL | Rock"
+Bad Apples | NULL | Rock
+Dead Horse | NULL | Rock
+Coma | NULL | Rock
 Colibri | Richard Bull | Jazz
 Love Is The Colour | R. Carless | Jazz
 Magnetic Ocean | Patrick Claher/Richard Bull | Jazz
@@ -942,17 +951,17 @@ Millenium | Maxton Gig Beesley Jnr. | Jazz
 Jacob''s Ladder | Julian Crampton | Jazz
 She Wears Black | G Harvey/R Hope-Taylor | Jazz
 Dark Side Of The Cog | Jean Paul Maunick | Jazz
-
-
-
-
-
-
-
-
-
-
-
+Different World | NULL | Rock
+"These Colours Don""t Run | NULL | Rock"
+Brighter Than a Thousand Suns | NULL | Rock
+The Pilgrim | NULL | Rock
+The Longest Day | NULL | Rock
+Out of the Shadows | NULL | Rock
+The Reincarnation of Benjamin Breeg | NULL | Rock
+For the Greater Good of God | NULL | Rock
+Lord of Light | NULL | Rock
+The Legacy | NULL | Rock
+Hallowed Be Thy Name (Live) [Non Album Bonus Track] | NULL | Rock
 The Wicker Man | Adrian Smith/Bruce Dickinson/Steve Harris | Rock
 Ghost Of The Navigator | Bruce Dickinson/Janick Gers/Steve Harris | Rock
 Brave New World | Bruce Dickinson/David Murray/Steve Harris | Rock
@@ -975,26 +984,26 @@ The Apparition | Janick Gers/Steve Harris | Rock
 Judas Be My Guide | Bruce Dickinson/David Murray | Rock
 Weekend Warrior | Janick Gers/Steve Harris | Rock
 Fear Of The Dark | Steve Harris | Rock
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Be Quick Or Be Dead | NULL | Rock
+The Number Of The Beast | NULL | Rock
+Wrathchild | NULL | Rock
+From Here To Eternity | NULL | Rock
+Can I Play With Madness | NULL | Rock
+Wasting Love | NULL | Rock
+Tailgunner | NULL | Rock
+The Evil That Men Do | NULL | Rock
+Afraid To Shoot Strangers | NULL | Rock
+Fear Of The Dark | NULL | Rock
+Bring Your Daughter... To The Slaughter... | NULL | Rock
+The Clairvoyant | NULL | Rock
+Heaven Can Wait | NULL | Rock
+Run To The Hills | NULL | Rock
 2 Minutes To Midnight | Adrian Smith/Bruce Dickinson | Rock
-
-
-
-
-
+Iron Maiden | NULL | Rock
+Hallowed Be Thy Name | NULL | Rock
+The Trooper | NULL | Rock
+Sanctuary | NULL | Rock
+Running Free | NULL | Rock
 Dream Of Mirrors | Janick Gers/Steve Harris | Rock
 The Clansman | Steve Harris | Rock
 Fear Of The Dark | Steve Harris | Rock
@@ -1050,13 +1059,13 @@ Purple Haze | Jimi Hendrix | Rock
 51st Anniversary | Jimi Hendrix | Rock
 The Wind Cries Mary | Jimi Hendrix | Rock
 Highway Chile | Jimi Hendrix | Rock
-
-
-
-
-
+Surfing with the Alien | NULL | Rock
+Ice 9 | NULL | Rock
+Crushing Day | NULL | Rock
+Always With Me, Always With You | NULL | Rock
+Satch Boogie | NULL | Rock
 Hill of the Skull | J. Satriani | Rock
-
+Circles | NULL | Rock
 Lords of Karma | J. Satriani | Rock
 Midnight | J. Satriani | Rock
 Echo | J. Satriani | Rock
@@ -1194,16 +1203,16 @@ Lords Of The Backstage | Kelly; Mosley; Rothery; Trewaves | Rock
 Blind Curve: Vocal Under A Bloodlight / Passing Strangers / Mylo / Perimeter Walk / Threshold | Kelly; Mosley; Rothery; Trewaves | Rock
 Childhoods End? | Kelly; Mosley; Rothery; Trewaves | Rock
 White Feather | Kelly; Mosley; Rothery; Trewaves | Rock
-
-
-
-
-
-
-
-
-
-
+Down Under | NULL | Rock
+Overkill | NULL | Rock
+Be Good Johnny | NULL | Rock
+Everything I Need | NULL | Rock
+Down by the Sea | NULL | Rock
+Who Can It Be Now? | NULL | Rock
+"It""s a Mistake | NULL | Rock"
+Dr. Heckyll & Mr. Jive | NULL | Rock
+Shakes and Ladders | NULL | Rock
+No Sign of Yesterday | NULL | Rock
 Springsville | J. Carisi | Jazz
 The Maids Of Cadiz | L. Delibes | Jazz
 The Duke | Dave Brubeck | Jazz
@@ -1247,21 +1256,21 @@ Lounge Act | Kurt Cobain | Rock
 Stay Away | Kurt Cobain | Rock
 On A Plain | Kurt Cobain | Rock
 Something In The Way | Kurt Cobain | Rock
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Time | NULL | Rock
+P.S.Apareça | NULL | Rock
+Sangue Latino | NULL | Rock
+Folhas Secas | NULL | Rock
+Poeira | NULL | Rock
+Mágica | NULL | Rock
+Quem Mata A Mulher Mata O Melhor | NULL | Rock
+Mundaréu | NULL | Rock
+O Braço Da Minha Guitarra | NULL | Rock
+Deus | NULL | Rock
+Mãe Terra | NULL | Rock
+Às Vezes | NULL | Rock
+Menino De Rua | NULL | Rock
+Prazer E Fé | NULL | Rock
+Elza | NULL | Rock
 Bark at the Moon | O. Osbourne | Rock
 I Don''t Know | B. Daisley; O. Osbourne & R. Rhoads | Rock
 Crazy Train | B. Daisley; O. Osbourne & R. Rhoads | Rock
@@ -1395,20 +1404,20 @@ Zither | Bill Berry-Peter Buck-Mike Mills-Michael Stipe | Rock
 So Fast, So Numb | Bill Berry-Peter Buck-Mike Mills-Michael Stipe | Rock
 Low Desert | Bill Berry-Peter Buck-Mike Mills-Michael Stipe | Rock
 Electrolite | Bill Berry-Peter Buck-Mike Mills-Michael Stipe | Rock
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Maluco Beleza | NULL | Rock
+O Dia Em Que A Terra Parou | NULL | Rock
+No Fundo Do Quintal Da Escola | NULL | Rock
+O Segredo Do Universo | NULL | Rock
+As Profecias | NULL | Rock
+Mata Virgem | NULL | Rock
+Sapato 36 | NULL | Rock
+Todo Mundo Explica | NULL | Rock
+Que Luz É Essa | NULL | Rock
+Diamante De Mendigo | NULL | Rock
+Negócio É | NULL | Rock
+Muita Estrela, Pouca Constelação | NULL | Rock
+Século XXI | NULL | Rock
+Rock Das Aranhas (Ao Vivo) (Live) | NULL | Rock
 By The Way | Anthony Kiedis; Flea; John Frusciante; and Chad Smith | Rock
 Universally Speaking | Anthony Kiedis; Flea; John Frusciante; and Chad Smith | Rock
 This Is The Place | Anthony Kiedis; Flea; John Frusciante; and Chad Smith | Rock
@@ -1462,12 +1471,12 @@ As The Years Go by | Albert King | Rock
 Soul Sacrifice | Carlos Santana | Rock
 Fried Neckbones And Home Fries | W.Correa | Rock
 Santana Jam | Carlos Santana | Rock
-
-
-
-
-
-
+Evil Ways | NULL | Rock
+"We""ve Got To Get Together/Jingo | NULL | Rock"
+Rock Me | NULL | Rock
+"Just Ain""t Good Enough | NULL | Rock"
+Funky Piano | NULL | Rock
+The Way You Do To Mer | NULL | Rock
 Holding Back The Years | Mick Hucknall and Neil Moss | Rock
 Money''s Too Tight To Mention | John and William Valentine | Rock
 The Right Thing | Mick Hucknall | Rock
@@ -1563,24 +1572,24 @@ Shape The Sky | Billy Duffy/Ian Astbury | Rock
 Speed Of Light | Billy Duffy/Bob Rock/Ian Astbury | Rock
 True Believers | Billy Duffy/Ian Astbury | Rock
 My Bridges Burn | Billy Duffy/Ian Astbury | Rock
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+She Sells Sanctuary | NULL | Rock
+Fire Woman | NULL | Rock
+"Lil"" Evil | NULL | Rock"
+Spirit Walker | NULL | Rock
+The Witch | NULL | Rock
+Revolution | NULL | Rock
+Wild Hearted Son | NULL | Rock
+Love Removal Machine | NULL | Rock
+Rain | NULL | Rock
+Edie (Ciao Baby) | NULL | Rock
+Heart Of Soul | NULL | Rock
+Love | NULL | Rock
+Wild Flower | NULL | Rock
+Go West | NULL | Rock
+Resurrection Joe | NULL | Rock
+Sun King | NULL | Rock
+Sweet Soul Sister | NULL | Rock
+Earth Mofo | NULL | Rock
 Break on Through | Robby Krieger; Ray Manzarek; John Densmore; Jim Morrison | Rock
 Soul Kitchen | Robby Krieger; Ray Manzarek; John Densmore; Jim Morrison | Rock
 The Crystal Ship | Robby Krieger; Ray Manzarek; John Densmore; Jim Morrison | Rock
@@ -1768,7 +1777,7 @@ The Refugee | U2 | Rock
 Two Hearts Beat As One | U2 | Rock
 Red Light | U2 | Rock
 Surrender | U2 | Rock
-40"" | U2 | Rock
+"40"""" | U2 | Rock"
 Zooropa | U2; Bono | Rock
 Babyface | U2; Bono | Rock
 Numb | U2; Edge; The | Rock
@@ -1845,38 +1854,41 @@ Slither | Dave Kushner; Duff; Matt Sorum; Scott Weiland & Slash | Rock
 Dirty Little Thing | Dave Kushner; Duff; Keith Nelson; Matt Sorum; Scott Weiland & Slash | Rock
 Loving The Alien | Dave Kushner; Duff; Matt Sorum; Scott Weiland & Slash | Rock
 Your Time Is Gonna Come | Page; Jones | Rock
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Sympton of the Universe | NULL | Rock
+Snowblind | NULL | Rock
+Black Sabbath | NULL | Rock
+Fairies Wear Boots | NULL | Rock
+War Pigs | NULL | Rock
+The Wizard | NULL | Rock
+N.I.B. | NULL | Rock
+Sweet Leaf | NULL | Rock
+Never Say Die | NULL | Rock
+Sabbath, Bloody Sabbath | NULL | Rock
+Iron Man/Children of the Grave | NULL | Rock
+Paranoid | NULL | Rock
+Rock You Like a Hurricane | NULL | Rock
+No One Like You | NULL | Rock
+The Zoo | NULL | Rock
+Loving You Sunday Morning | NULL | Rock
+Still Loving You | NULL | Rock
+Big City Nights | NULL | Rock
+Believe in Love | NULL | Rock
+Rhythm of Love | NULL | Rock
+"I Can""t Explain | NULL | Rock"
+Tease Me Please Me | NULL | Rock
+Wind of Change | NULL | Rock
+Send Me an Angel | NULL | Rock
 Amanda | Luca Gusella | Jazz
 Despertar | Andrea Dulbecco | Jazz
 I Guess You''re Right | Darius 'Take One' Minwalla/Jon Auer/Ken Stringfellow/Matt Harris | Rock
 Love Comes | Darius 'Take One' Minwalla/Jon Auer/Ken Stringfellow/Matt Harris | Rock
 OAM''s Blues | Aaron Goldberg | Jazz
+
 (1427 ligne(s))
 
-Q4
+------------------------------------------------ 
+Q4- Donnez les 10 albums les plus longs.
+-----------------------------------------------
 229 | Lost; Season 3 | 70665582
 253 | Battlestar Galactica; Season 1 | 70213784
 230 | Lost; Season 1 | 64854936
@@ -1889,7 +1901,9 @@ Q4
 141 | Greatest Hits | 15065731
 (10 ligne(s))
 
-Q5
+---- ----------------------------------------------------------
+Q5-Donnez le nombre d'albums produits pour chaque artiste.
+-----------------------------------------------------------------
 90 | Iron Maiden | 21
 22 | Led Zeppelin | 14
 58 | Deep Purple | 11
@@ -2167,7 +2181,9 @@ Q5
 165 | Jackson Browne | 0
 (275 ligne(s))
 
-Q6
+------- -------------------------------------------------------------
+Q6-Donnez le nombre de morceaux produits par chaque artiste.
+----------------------------------------------------------------------
 90 | Iron Maiden | 213
 150 | U2 | 135
 22 | Led Zeppelin | 114
@@ -2445,11 +2461,16 @@ Q6
 39 | Fernanda Porto | 0
 (275 ligne(s))
 
-Q7
+----------------------------------------------------------------------
+  Q7-Donnez le genre de musique le plus écouté dans les années 2000.
+-----------------------------------------------------------------------
 Rock | 1454
 (1 ligne(s))
 
-Q8
+
+----------------------------------------------------------------------------------------
+Q8-Donnez les noms de toutes les playlists où figurent des morceaux de plus de 4 minutes.
+----------------------------------------------------------------------------------------
 Classical 101 - Deep Cuts
 Classical 101 - The Basics
 Music Videos
@@ -2463,7 +2484,9 @@ Classical 101 - Next Steps
 Heavy Metal Classic
 (11 ligne(s))
 
-Q9
+----------------------------------------------------------------------------------
+Q9-Donnez les morceaux de Rock dont les artistes sont en France.
+------------------------------------------------------------------------------------
 2664 | Time Is On My Side | The Rolling Stones
 2697 | I Go Wild | The Rolling Stones
 2666 | Play With Fire | The Rolling Stones
@@ -2509,7 +2532,10 @@ Q9
 2675 | Let''s Spend The Night Together | The Rolling Stones
 (43 ligne(s))
 
-Q10
+
+-----------------------------------------------------------------
+Q10-Donnez la moyenne des tailles des morceaux par genre musical.
+------------------------------------------------------------------
 Sci Fi & Fantasy | 532930426.153846
 Science Fiction | 507078984.153846
 Drama | 506946966.765625
@@ -2537,7 +2563,9 @@ Opera | 2861468.000000
 Rock And Roll | 2123262.250000
 (25 ligne(s))
 
-Q11
+----------------------------------------------------------------------------
+Q11-Donnez les playlist où figurent des morceaux d'artistes nés avant 1990.
+------------------------------------------------------------------------------
 Brazilian Music
 Classical 101 - The Basics
 Classical 101 - Deep Cuts
